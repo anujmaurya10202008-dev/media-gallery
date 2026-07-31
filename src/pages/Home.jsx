@@ -6,7 +6,6 @@ import ResultsGrid from "../components/ResultsGrid";
 
 const Home = () => {
   const query = useSelector((state) => state.search.query);
-  console.log(query);
 
   return (
     <>
