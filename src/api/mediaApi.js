@@ -2,7 +2,7 @@ import axios from "axios";
 
 const PixelApi = import.meta.env.VITE_PEXEL_KEY;
 const UnsplashApi = import.meta.env.VITE_UNSPLASH_KEY;
-const gifApi = import.meta.env.VITE_GIF_KEY;
+const gifApi = import.meta.env.VITE_GIF_KEY?.trim();
 
 export const fetchUnsplash = async (query, page = 1, per_page = 15) => {
   const res = await axios.get("https://api.unsplash.com/search/photos", {
